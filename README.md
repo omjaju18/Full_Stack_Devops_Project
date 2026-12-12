@@ -453,3 +453,5 @@ kubectl port-forward svc/argocd-server -n argocd 8081:443
 ## 📄 License
 
 MIT License — feel free to fork and build your own version!
+
+Preparing for interviews? See [Kubernetes interview questions](https://store.omjaju.com/interview-questions/kubernetes/), [Docker interview questions](https://store.omjaju.com/interview-questions/docker/) and [CI/CD and GitHub Actions interview questions](https://store.omjaju.com/interview-questions/ci-cd-github-actions/) by [omjaju.com](https://omjaju.com/).
