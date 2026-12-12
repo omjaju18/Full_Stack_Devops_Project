@@ -1,6 +1,6 @@
 image:
   repository: omjaju18/ipl-voter
-  tag: "32a41f2bb06d13465ba501280436fc12b16e68b9"
+  tag: "22358ef25add0136e1d9ded4b4bfdf5e3d1c7c72"
   pullPolicy: IfNotPresent
 
 replicaCount: 1
